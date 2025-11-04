@@ -1,0 +1,489 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>protfolio</title>
+<link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+    <style>
+        *
+        {
+            margin:0px;
+            padding: 0px;
+            color: white;
+             font-family:initial;
+        }
+        body
+        {
+            background-color: rgb(0, 0, 0);
+        }
+        header
+        {
+            display: flex;
+            justify-content: space-between;
+            align-content: center;
+             padding:15px 10%;
+            background-color: rgb(0, 0, 0);
+        }
+        .logo
+        {
+            cursor: pointer;
+            font-size: 40px;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            color:rgb(255, 34, 34);
+            font-weight:bolder;
+            font-family: sans-serif;
+            position: absolute;
+            left: -10px;
+        }
+        .link
+        {
+            list-style: none;       
+        }
+        .link li
+        {
+            display: inline-block;
+            position: relative;
+            left: 300px;
+            top: -5px;
+        }
+        a
+        {
+            text-decoration: none;
+            color: white;
+            font-size: x-large;
+            padding: 8px 30px;
+        }
+        .link li a:hover
+        {
+           color:rgb(82, 236, 35);
+        }
+        ul
+        {
+            position: relative;
+            left: 200px;
+        }
+        .button
+        {
+            background-color: rgb(175, 16, 16);
+            border-radius: 5px;
+            padding: 3px;
+            position: relative;
+            top: 10px;
+        }
+        .button:hover
+        {
+             box-shadow: 0px 0px 20px 4px rgb(255, 255, 255);
+        }
+        #cover
+        {
+            height: 500px;
+            width: 1366px;
+            background: linear-gradient(rgb(109, 102, 109),black);
+    background-attachment: fixed;
+        }
+        .profilephoto
+        {
+            border-radius: 200px;
+            position: relative;
+            left: 900px;
+            top: 100px;
+             box-shadow: 0px 0px 20px 4px rgb(255, 255, 255);
+        }
+        .iam
+        {
+            color: WHITE; 
+            font-size: xxx-large;
+            font-family:initial;
+            position: absolute;
+            bottom: 350px;
+            left: 100px;
+        }
+        .white
+        {
+            color: red;
+            position: absolute;
+            bottom: 300px;
+            left: 120px;
+             font-size: xxx-large;
+            font-family:initial;
+        }
+        .icon
+        {
+            display: inline-flex;
+            position: relative;
+            left: 150px;
+            top: 100px;
+        }
+        .intro
+        {
+            color: white;
+            position: absolute;
+            left: 100px;
+            bottom: 200px;
+        }
+        .slogan
+        {
+            color: skyblue;
+        }
+        #about
+        {
+            height: 550px;
+            width: 1350px;
+            background: linear-gradient(rgb(109, 102, 109),black);
+    background-attachment: fixed;
+            padding: 10px;
+            position: relative;
+        }
+        h1
+        {
+            color: white;
+        }
+        p
+        {
+            color: white;
+        }
+        .me
+        {
+            position: absolute;
+            left: 40px;
+            top: 330px;
+            font-size: larger;
+            background: linear-gradient(rgb(109, 102, 109),black);
+    background-attachment: fixed;  
+            width: 500px;
+            height: 160px;
+            padding: 20px;
+            border-radius: 20px;
+        }
+        #skills
+        {
+            position: absolute;
+            top: 70px;
+            font-size: larger;
+            background-color: rgb(85, 84, 84);  
+            width: 600px;
+            height: 420px;
+            padding: 20px;
+            border-radius: 20px;
+            left: 650px;
+            color: white;
+        }
+        ul
+        {
+            position: relative;
+            left: 40px;
+            top: 20px;
+        }
+        .tools
+        {
+            position: absolute;
+            top: 230px;
+            left: 400px;
+        }
+        .per
+        {
+            position: absolute;
+            top: 230px;
+        }
+        .img
+        {
+            height: 248px;
+            width: 248px;
+            position: absolute;
+            left: 180px;
+            top: 60px;
+            border-radius: 20px;
+            box-shadow: 0px 0px 20px 4px rgb(255, 255, 255);
+        }
+        #project
+        {
+            height: 700px;
+            width: 1350px;
+            background-color: rgb(31, 31, 31);
+            padding: 10px;
+            position: relative;
+            background: linear-gradient(rgb(109, 102, 109),black);
+    background-attachment: fixed;
+        }
+        #contact
+        {
+            height: 350px;
+            width: 1000px;
+            background-color: rgb(31, 31, 31);
+            padding: 50px;
+            position: absolute;
+            left: 10%;
+            border-radius: 20px;
+             background: linear-gradient(rgb(109, 102, 109),black);
+    background-attachment: fixed;
+        }
+        .eml
+        {
+            position: absolute;
+            left: 600px;
+            top: 140px;
+        }
+        #t1
+        {
+            width: 450px;
+            height: 30px;
+            border-radius: 10px;
+        }
+         #t2
+        {
+            width: 450px;
+            height: 30px;
+            border-radius: 10px;
+        }
+         #t3
+        {
+            width: 1000px;
+            height: 100px;
+            border-radius: 10px;
+        }
+        button
+        {
+            background-color: rgb(150, 6, 6);
+            padding: 5px;
+            position: absolute;
+            left: 45%;
+            top: 85%;
+        }
+        .pro1
+        {
+            height: 250px;
+            width: 350px;
+            position: absolute;
+            left: 100px;
+            top: 100px;
+            
+        }
+        .ph1
+        {
+            border-radius: 10px;
+            opacity: 0.5;
+        }
+        .ph1:hover
+        {
+            opacity: 100;
+             transform: scale(1.1);
+            transition: 1s;
+            box-shadow: 0px 0px 20px 4px rgb(86, 203, 233);
+        }
+        
+        .pro2
+        {
+            height: 250px;
+            width: 350px; 
+            position: absolute;
+            left: 500px;
+            top: 100px;
+        }
+        .ph2
+        {
+            border-radius: 10px;
+            opacity: 0.5;
+        }
+        .ph2:hover
+        {
+            opacity: 100;
+             transform: scale(1.1);
+            transition: 1s;
+            box-shadow: 0px 0px 20px 4px rgb(86, 203, 233);
+        }
+        .pro4
+        {
+            height: 250px;
+            width: 350px;
+            position: absolute;
+            left: 900px;
+            top: 100px;
+        }
+        .ph4
+        {
+            border-radius: 10px;
+            opacity: 0.5;
+        }
+        .ph4:hover
+        {
+            opacity: 100;
+             transform: scale(1.1);
+            transition: 1s;
+            box-shadow: 0px 0px 20px 4px rgb(86, 203, 233);
+        }
+        .pro5
+        {
+            height: 250px;
+            width: 350px;
+            position: absolute;
+            left: 300px;
+            top: 400px;
+        }
+        .ph5
+        {
+            border-radius: 10px;
+            opacity: 0.5;
+        }
+        .ph5:hover
+        {
+            opacity: 100;
+             transform: scale(1.1);
+            transition: 1s;
+            box-shadow: 0px 0px 20px 4px rgb(86, 203, 233);
+        }
+        .pro6
+        {
+            height: 250px;
+            width: 350px;
+            position: absolute;
+            left: 730px;
+            top: 400px;
+        }
+        .ph6
+        {
+            border-radius: 10px;
+            opacity: 0.5;
+        }
+        .ph6:hover
+        {
+            opacity: 100;
+             transform: scale(1.1);
+            transition: 1s;
+            box-shadow: 0px 0px 20px 4px rgb(86, 203, 233);
+        }
+        #navebar
+        {
+            position: sticky;
+            top: 0;
+            z-index: 1;
+        }
+    </style>
+</head>
+<body>
+    <header id="navebar">
+        <a href="https://www.google.com" class="logo">MyProtfolio</a>
+            <nav>
+                <ul class="link">
+                    <li><a href="#cover">Home</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#project">Projects</a></li>
+                    <li><a href="#skills">Skills</a></li>
+                </ul>
+            </nav>
+            <a href="#contact" class="button">Call Us</a>
+        </header>
+        <br>
+    <div id="cover">
+        <img class="profilephoto" src="IMG_20251023_125032.jpg" height="300px" width="300px">
+        <div class="name">
+            <h1 class="iam"> Hey! I'm Athiswaran</h1>
+            <h1 class="white"> UI/UX DESIGNER </h1>
+        </div>
+        <div class="intro">
+            <p>Welcome to my protfolio! I'm UI/UX Designer.</p>
+            <p> I Enjoy using my creativity and problem-solving skills to create digital experiences<br> that not only look great but also work seamlessly for the user.</p>
+            <br><p class="slogan">"I believe that countinuous learning is the key to success."</p>
+        </div>
+        <div class="icon">
+            <a href="#"><i class='bx bxl-whatsapp'></i></a>
+            <a href="#"><i class='bx bxl-facebook'></i></a>
+            <a href="#"><i class='bx bxl-instagram'></i></a>
+            <a href="#"><i class='bx bxl-linkedin'></i></a>
+        </div>
+    </div>
+    <br>
+    <div id="about">
+        <h1>About Me</h1>
+        <div class="me">
+        <p>
+            I am UI/UX Designer with The ambition to change the <br> world by creating solutions thet makes the most difficult <br> things easy. Impacting peoples lives everyday is a feeling <br> that is second to none.
+        </p>
+        <br><p class="slogan">"We are what we repeatedly do. Excellence, then is not an act, but a habit."</p>
+        </div>
+        <img class="img" src="IMG_20251023_125032.jpg">
+        <div id="skills">
+        <div class="soft">
+         <h2>Soft skills</h2>   
+        <ul>
+            <li>HTML, CSS, JAVA SCRIPT</li>
+            <li>BALASMIQ, FIGMA , ADOBE XD</li>
+            <li>WORDPRESS</li>
+            <li>MySQL Workbench</li>
+            <li>WIREFRAMING</li>
+       </ul> 
+        </div>
+        <div class="tools">   
+        <h2>Tools</h2>
+       <ul>
+            <li>Figma</li>
+            <li>Adobe Xd</li>
+            <li>Wordpress</li>
+            <li>Adobe Photoshop</li>
+            <li>Adobe lightroom</li>
+       </ul> 
+       </div>
+       <div class="per" >
+        <h2>Personal skills</h2>
+       <ul>
+            <li>Teamwork</li>
+            <li>time Management</li>
+            <li>Desire to learn</li>
+            <li>Task Prioritising</li>
+            <li>Responsibility</li>
+            <li>Adaptive design</li>
+            <li>Design Thinking</li>
+       </ul> 
+       </div>      
+    </div>
+    </div>
+    <br>
+    <div id="project">
+        <h1>Projects</h1>
+        <div class="pro1">
+            <a href="https://share.balsamiq.com/c/upoWGQuYxGzFErCAwqBWrD.jpg"><img class="ph1" src="img01.jpg" height="250" width="350"></a>
+            <h3>Wireframing</h3>
+        </div>
+        <div class="pro2">
+            <a href="https://lovelyaathi15-sys.github.io/html/"><img class="ph2" src="img02.png" height="250" width="350"></a>
+            <h3>HTML</h3>
+        </div>
+        <div class="pro4">
+            <a href="//lovelyaathi15-sys.github.io/mp/"><img class="ph4" src="img04.jpg" height="250" width="350"></a>
+            <h3>HTML+CSS+JS</h3>
+        </div>
+        <div class="pro5">
+            <a href="https://www.figma.com/design/38jTsJYS3L05ddwWgDsZQv/Untitled?node-id=0-1&t=mn0NQzcSlx17yMAF-1"><img class="ph5" src="img05.png" height="250" width="350"></a>
+            <h3>FIGMA</h3>
+        </div>
+        <div class="pro6">
+            <a href="https://dev-i-am-aathi.pantheonsite.io/elementor-154/2"><img class="ph6" src="img06.png" height="250" width="350"></a>
+            <h3>Wordpress</h3>
+        </div>
+
+    </div>
+    <br>
+    <div id="contact">
+        <h1>Contact</h1>
+        <br>
+        <h3> Have an Idea or a role In mind? Let's Talk.</h3>
+        <br>
+        <form>
+            <label for="Name">Name</label>
+            <br>
+            <Input type="text" id="t1"Name"t1" placeholder="Name">
+            <br>
+            <div class="eml">
+            <label for="Name">Mail Id</label>
+            <br>
+            <Input type="email" id="t2"Name"t2" placeholder="example@gmail.com"></div>
+        <br><br>
+            <label for="Name">Messege</label>
+            <br>
+            <Input type="text" id="t3"Name"t3" placeholder="Tell Me About your Project">
+        </form>
+        <button> Send Messege </button>
+    </div>
+</body>
+</html>
